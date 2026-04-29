@@ -1,0 +1,66 @@
+"""
+
+import math as s
+print(s.factorial(5))
+print(s.pi)
+print(s.sqrt(25))
+print (s.ceil(53.3))
+print(s.floor(53.3))
+
+
+
+from scipy import constants as s
+
+print(s.gram)
+print(s.milli)
+print(s.hour)
+print(s.degree)
+print(s.pound)
+print(s.year)
+print(s.day)
+
+
+import time as t
+print(t.ctime())
+print("Santo")
+t.sleep(10)
+print("Dharis")
+
+"""
+"""""
+#Task 1
+import webbrowser as s
+s.open_new_tab("www.google.com")
+
+#Task 2
+
+import pywhatkit as py
+py.playonyt("Neelothi")
+
+"""""
+"""""
+#Task 3
+
+import pywhatkit as py
+py.sendwhatmsg_instantly("+919994305292","Hi vanakkam da pulleeeeey")
+
+#Task 4
+
+import time as t  
+print(t.time())
+
+"""""
+"""""
+#Task 5
+
+import calendar as c
+print(c.calendar(2090))
+
+
+
+#Task 6
+
+import calendar as c
+print(c.month(3000,9,3))
+
+"""""
